@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        // Use: class="font-bebas"
+                        bebas: ['"Bebas Neue"', 'cursive'],
+                        // Use: class="font-roboto"
+                        roboto: ['Roboto', 'sans-serif'],
+                        abril: ['Abril Fatface', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="">
+    <!-- header -->
+
+    <div class="w-full bg-slate-900">
+        <h1 class="text-4xl font-abril font-bebas text-white tracking-widest font-bold p-4 text-center ">OUR PRODUCTS
+        </h1>
+    </div>
+
+    <div id="container1" class=" container mx-auto px-4 grid  max-sm:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-7 gap-4 rounded-md mt-5 p-5 ">
+
+        <!-- cotainer1 -->
+    </div>
+    <!-- second heading -->
+
+    <div class="w-full ">
+        <h1 class="text-4xl font-abril font-bebas text-slate-900 tracking-[10px] font-bold p-4 text-center ">Based on Choice</h1>
+
+    </div>
+    <!-- container2 -->
+    <div id="container2" class=" container px-5 py-5 mx-auto grid max-sm:grid-cols-4 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-4  gap-4 rounded-md mt-5 p-5  ">
+        
+
+    </div>
+    <div id="products">
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
